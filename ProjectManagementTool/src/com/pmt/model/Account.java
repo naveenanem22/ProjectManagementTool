@@ -62,6 +62,9 @@ public class Account {
 	
 	@Column(name="ac_type")
 	private String type;
+
+	@Column(name="ac_email")
+	private String accountEmail;
 		
 	
 	
